@@ -1,0 +1,3 @@
+# local petition database holds personal details (name, mobile number)
+data/hacknorth.db*
+__pycache__/

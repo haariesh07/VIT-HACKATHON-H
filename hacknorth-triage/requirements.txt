@@ -1,0 +1,18 @@
+# core (everything runs offline with just these)
+scikit-learn>=1.4
+pandas>=2.1
+numpy
+scipy
+joblib
+streamlit>=1.50
+plotly>=5.20
+pydeck
+
+# optional: multilingual duplicate detection (fixes cross-language matching) - needs internet once
+sentence-transformers
+
+# optional: fine-tune IndicBERT (triage/finetune_transformer.py)
+# transformers
+# torch
+# datasets
+# accelerate

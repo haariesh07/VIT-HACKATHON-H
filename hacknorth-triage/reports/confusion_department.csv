@@ -1,0 +1,7 @@
+,pred water,pred roads,pred electricity,pred sanitation,pred health,pred police
+true water,10,0,0,1,0,0
+true roads,1,9,1,0,0,0
+true electricity,1,0,16,0,2,2
+true sanitation,2,1,1,12,2,0
+true health,3,0,0,2,13,1
+true police,0,1,0,0,2,11

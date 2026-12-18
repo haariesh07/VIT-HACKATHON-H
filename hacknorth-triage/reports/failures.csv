@@ -1,0 +1,30 @@
+petition_id,split,language,text,dept_true,dept_pred,dept_conf,urg_true,urg_pred,note
+P0015,test,hi,"नमस्कार, Perambur में मुफ्त स्वास्थ्य शिविर लगाने का अनुरोध है।",health,sanitation,0.332,low,low,low model confidence; runner-up was water
+P0049,test,te,"నమస్కారం, T Nagar లో Gandhi Road వద్ద ప్రధాన పైపులైన్ లీక్ అవుతోంది, నీరు రోడ్డుపై ప్రవహిస్తోంది. ధన్యవాదాలు.",water,sanitation,0.296,medium,high,low model confidence; runner-up was police
+P0050,test,hi,Chromepet में कचरा न उठने से मच्छर और मक्खियां बढ़ गई हैं। धन्यवाद।,sanitation,health,0.508,medium,high,ambiguous by design: spans two departments; runner-up was sanitation
+P0058,test,hi,"महोदय, Porur पार्क के पास स्ट्रीट लाइट काम नहीं कर रही है।",electricity,police,0.425,low,high,low model confidence; runner-up was water
+P0078,test,hi,Velachery में मुफ्त स्वास्थ्य शिविर लगाने का अनुरोध है। धन्यवाद।,health,water,0.491,low,low,runner-up was roads
+P0127,test,en,More dustbins are needed at the Velachery market.,sanitation,sanitation,0.32,low,high,low model confidence
+P0134,test,te,"అయ్యా, Porur పార్క్ దగ్గర వీధి దీపం వెలగడం లేదు.",electricity,police,0.389,low,high,low model confidence; runner-up was water
+P0170,test,ta,"வணக்கம், Velachery பகுதியில் இலவச மருத்துவ முகாம் நடத்த வேண்டுகிறேன்.",health,water,0.277,low,medium,low model confidence; runner-up was roads
+P0171,test,mixed,"Sir, Kodambakkam la 1 days ah water supply illa, please fix pannunga.",water,water,0.941,medium,high,code-mixed text: romanised words missing from training vocabulary
+P0174,test,te,"అయ్యా, Guindy లో రాత్రిపూట గొలుసు దొంగతనాలు పదేపదే జరుగుతున్నాయి.",police,health,0.286,high,high,low model confidence; runner-up was police
+P0178,test,te,"అయ్యా, Porur మార్కెట్‌లో మరిన్ని చెత్త డబ్బాలు ఏర్పాటు చేయమని కోరుతున్నాను.",sanitation,water,0.359,low,high,low model confidence; runner-up was police
+P0182,test,te,"నమస్కారం, Mylapore లో రాత్రిపూట గొలుసు దొంగతనాలు పదేపదే జరుగుతున్నాయి.",police,health,0.255,high,high,low model confidence; runner-up was sanitation
+P0219,test,hi,"महोदय, Velachery में मुफ्त स्वास्थ्य शिविर लगाने का अनुरोध है। धन्यवाद।",health,water,0.487,low,low,runner-up was sanitation
+P0247,test,te,Perambur లో ట్రాన్స్‌ఫార్మర్ పెద్ద శబ్దంతో నిప్పురవ్వలు వస్తున్నాయి.,electricity,health,0.296,high,high,low model confidence; runner-up was police
+P0269,test,hi,"नमस्कार, Anna Nagar में कचरा न उठने से मच्छर और मक्खियां बढ़ गई हैं।",sanitation,health,0.514,medium,high,ambiguous by design: spans two departments; runner-up was sanitation
+P0280,test,ta,Porur பகுதியில் இலவச மருத்துவ முகாம் நடத்த வேண்டுகிறேன். நன்றி.,health,sanitation,0.255,low,high,low model confidence; runner-up was roads
+CH01,challenge,en,Water from the tap has been brownish for a week and my kids have stomach pain.,water,water,0.738,high,medium,unseen phrasing (hand-written challenge set)
+CH02,challenge,en,"The canal behind our colony is full of plastic and stinks, please clean it.",sanitation,roads,0.419,medium,medium,unseen phrasing (hand-written challenge set); low model confidence; runner-up was water
+CH03,challenge,en,A tree fell on the main road in Guindy blocking buses and the road is closed.,roads,water,0.381,high,medium,unseen phrasing (hand-written challenge set); low model confidence; runner-up was roads
+CH04,challenge,en,Government hospital in Tambaram is asking patients to buy medicines outside.,health,health,0.426,medium,high,unseen phrasing (hand-written challenge set); low model confidence
+CH05,challenge,en,Someone is selling banned gutka near the school gate in Perambur and nobody acts.,police,roads,0.488,medium,low,unseen phrasing (hand-written challenge set); runner-up was electricity
+CH06,challenge,en,Electricity meter reading has been wrong for 3 months and our bill doubled.,electricity,water,0.324,low,high,unseen phrasing (hand-written challenge set); low model confidence; runner-up was sanitation
+CH07,challenge,en,The footpath in Mylapore is broken and elderly people keep slipping.,roads,electricity,0.252,medium,medium,unseen phrasing (hand-written challenge set); low model confidence; runner-up was roads
+CH09,challenge,ta,எங்கள் தெருவில் மழைநீர் தேங்கி சாக்கடை கலந்து நிற்கிறது.,sanitation,electricity,0.285,medium,high,unseen phrasing (hand-written challenge set); low model confidence; runner-up was sanitation
+CH10,challenge,ta,"நேற்று இரவு முதல் எங்கள் பகுதியில் மின்சாரம் இல்லை, முதியவர்கள் சிரமப்படுகிறார்கள்.",electricity,health,0.297,medium,high,unseen phrasing (hand-written challenge set); low model confidence; runner-up was electricity
+CH11,challenge,hi,"हमारे मोहल्ले में नल से पानी बहुत कम आ रहा है, सुबह सिर्फ दस मिनट।",water,water,0.67,medium,high,unseen phrasing (hand-written challenge set)
+CH14,challenge,te,ప్రభుత్వ ఆసుపత్రిలో రాత్రి సమయంలో నర్సులు ఉండటం లేదు.,health,police,0.509,medium,low,unseen phrasing (hand-written challenge set); runner-up was sanitation
+CH16,challenge,mixed,"Guindy bus stop kitta kuppai kottitu poraanga, smell thaanga mudiyala.",sanitation,water,0.624,medium,low,unseen phrasing (hand-written challenge set); code-mixed text: romanised words missing from training vocabulary; runner-up was electricity
+CH17,challenge,mixed,"Sholinganallur la night la romba loud ah DJ music podraanga, thoonga mudiyala.",police,police,0.431,low,medium,unseen phrasing (hand-written challenge set); code-mixed text: romanised words missing from training vocabulary; low model confidence

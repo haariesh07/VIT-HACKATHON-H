@@ -1,0 +1,10 @@
+{
+  "threshold": 0.42,
+  "precision": 0.761,
+  "recall": 0.331,
+  "f1": 0.461,
+  "backend": "tfidf",
+  "true_pairs": 251,
+  "recall_same_language": 0.917,
+  "recall_cross_language": 0.095
+}
